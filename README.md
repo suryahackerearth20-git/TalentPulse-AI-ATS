@@ -1,97 +1,117 @@
-💜 TalentPulse
+# 💜 TalentPulse – AI-Powered Recruitment & Applicant Tracking System
 
-🚀 AI-Powered Recruitment & Applicant Tracking System
+🚀 **Smarter Hiring. Better Talent. Brighter Future.**
 
-✨ Smarter Hiring. Better Talent. Brighter Future. ✨
+An enterprise-grade, full-stack AI recruitment platform designed to modernize hiring through intelligent resume analysis, explainable candidate matching, automated recruitment workflows, and real-time analytics.
 
-🌟 About the Project
+## ✨ Key Features
 
-TalentPulse is an AI-powered recruitment platform designed to simplify and modernize the hiring process. It helps recruiters manage candidates, analyze resumes and streamline recruitment activities using modern web technologies and Artificial Intelligence.
+- 🤖 AI-powered resume analysis and parsing
+- 🎯 Intelligent candidate-job matching
+- 👥 Applicant and candidate management
+- 💼 Job posting and management
+- 📋 8-stage Kanban hiring pipeline
+- 🎤 Interview scheduling and feedback
+- 🧠 AI Recruitment Assistant
+- 📊 Interactive recruitment analytics
+- 🔐 Secure authentication and role-based access control
+- ⚡ Real-time updates using WebSockets
 
-✨ Key Features
+## 🛠️ Technology Stack
 
-- 🤖 AI-powered resume analysis
-- 📄 Intelligent resume parsing
-- 🎯 Candidate matching
-- 👥 Applicant management
-- 💼 Job management
-- 📊 Recruitment dashboard
-- 🔐 Secure authentication
+| Technology | Purpose |
+|---|---|
+| ⚛️ React + TypeScript | Frontend |
+| 🐍 Python | Backend |
+| ⚡ FastAPI | REST API |
+| 🧠 NLP + Scikit-learn | AI-powered matching |
+| 🗄️ PostgreSQL | Database |
+| 🔄 Redis + Celery | Background processing |
+| 🐳 Docker | Containerization |
+| 🎨 Tailwind CSS | UI Styling |
 
-🛠️ Tech Stack
+## 🏗️ Project Architecture
 
-Technology| Purpose
-⚛️ React| Frontend
-🐍 Python| Backend
-⚡ FastAPI| API Development
-🧠 AI & NLP| Intelligent Processing
-🗄️ Database| Data Management
-🐳 Docker| Containerization
-
-🏗️ Project Structure
-
+```text
 TalentPulse/
-├── 📁 backend/
-├── 📁 frontend/
-├── 📁 tests/
-├── 🐳 docker-compose.yml
-├── 🔒 .env.example
-├── 🚫 .gitignore
-└── 📘 README.md
+├── backend/
+│   ├── app/
+│   │   ├── ai/
+│   │   ├── api/
+│   │   ├── core/
+│   │   ├── database/
+│   │   ├── models/
+│   │   └── services/
+│   ├── migrations/
+│   └── requirements.txt
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── layouts/
+│   │   ├── pages/
+│   │   └── services/
+│   └── package.json
+├── tests/
+├── docker-compose.yml
+├── .env.example
+├── .gitignore
+└── README.md
+```
 
-🚀 Getting Started
+## 🚀 Getting Started
 
-1. Clone the Repository
+### 1. Clone the Repository
 
-git clone https://github.com/YOUR_USERNAME/TalentPulse-AI-ATS.git
+```bash
+git clone https://github.com/suryahackerearth20-git/TalentPulse-AI-ATS.git
 cd TalentPulse-AI-ATS
+```
 
-2. Start the Backend
+### 2. Start with Docker
 
-cd backend
-python -m venv venv
-venv\Scripts\activate
-pip install -r requirements.txt
-uvicorn app.main:app --reload
+```bash
+docker compose up --build
+```
 
-3. Start the Frontend
+### 3. Access the Application
 
-Open another terminal:
+| Service | URL |
+|---|---|
+| 🎨 Frontend | http://localhost:5173 |
+| ⚙️ Backend | http://localhost:8000 |
+| 📚 API Documentation | http://localhost:8000/docs |
 
-cd frontend
-npm install
-npm run dev
+## 🔒 Security & Responsible AI
 
-🌐 Application URLs
+- Secure JWT-based authentication.
+- Role-based access control.
+- Explainable AI matching scores.
+- Human-supervised recruitment decisions.
+- Privacy-conscious candidate data handling.
 
-- 🎨 Frontend: http://localhost:5173
-- ⚙️ Backend: http://127.0.0.1:8000
-- 📚 API Documentation: http://127.0.0.1:8000/docs
+## 🔮 Future Enhancements
 
-🔮 Future Enhancements
+- 🧠 Advanced AI candidate ranking.
+- 🎤 Intelligent interview assistance.
+- 📊 Advanced recruitment insights.
+- 📅 Automated interview scheduling.
 
-- 🧠 Advanced AI candidate ranking
-- 🎤 AI interview assistance
-- 📊 Advanced recruitment analytics
-- 📅 Automated interview scheduling
+## 👨‍💻 Developer
 
-🎯 Our Vision
+**Suryadhas S**
 
-Making recruitment smarter, faster and more efficient through Artificial Intelligence.
-
-👨‍💻 Developer
-
-Suryadhas S
-
-- 🎓 Computer Science Engineering Student
-- 🤖 AI & Machine Learning Enthusiast
-- 💻 Python & Software Development
-- 🧠 AI Engineer
+🎓 Computer Science Engineering  
+🤖 AI & Machine Learning  
+💻 Python & Software Development  
+🧠 AI Engineer
 
 ---
 
-💜 TalentPulse
+### 💜 TalentPulse
 
-Discover Potential. Connect Talent. Inspire Growth.
-⭐ If you like this project, don't forget to give it a star!
-Made with ❤️ and innovation.
+**Discover Potential. Connect Talent. Inspire Growth.**
+
+⭐ If you find this project useful, consider giving it a star!
+
+*Built with ❤️, AI, and innovation.*
